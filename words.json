@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "crisp",
-    "description": "One of Rachel and Hallie\u2019s high-fives.",
-    "example": "*high-fives*\nBro, that was heckin crisp.",
-    "link": "http://crisp.urbanup.com/14541006",
-    "last_used": "2026-11-29"
+    "word": "aired",
+    "description": "Being ignored by someone when making a statement or asking a question. Also known as blanked and turfed.",
+    "example": "Person 1: Did u watch ** last nite?\nPerson 2:......\nPerson 3: O no u got aired!",
+    "link": "https://www.urbandictionary.com/define.php?term=aired",
+    "last_used": "2026-11-30"
   },
   "fallback_words": [
     {
@@ -236,7 +236,7 @@
       "description": "Being ignored by someone when making a statement or asking a question. Also known as blanked and turfed.",
       "example": "Person 1: Did u watch ** last nite?\nPerson 2:......\nPerson 3: O no u got aired!",
       "link": "https://www.urbandictionary.com/define.php?term=aired",
-      "last_used": "2026-11-12"
+      "last_used": "2026-11-30"
     },
     {
       "word": "whimz",
