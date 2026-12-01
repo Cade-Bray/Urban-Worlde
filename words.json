@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "aired",
-    "description": "Being ignored by someone when making a statement or asking a question. Also known as blanked and turfed.",
-    "example": "Person 1: Did u watch ** last nite?\nPerson 2:......\nPerson 3: O no u got aired!",
-    "link": "https://www.urbandictionary.com/define.php?term=aired",
-    "last_used": "2026-11-30"
+    "word": "blunt",
+    "description": "noun: blunt; plural noun: blunts\na hollowed-out cigar filled with cannabis.",
+    "example": "Adam: Pass me the blunt dude.\n\nJames: OK bro!",
+    "link": "http://blunt.urbanup.com/13773186",
+    "last_used": "2026-12-01"
   },
   "fallback_words": [
     {
@@ -19,7 +19,7 @@
       "description": "noun: blunt; plural noun: blunts\na hollowed-out cigar filled with cannabis.",
       "example": "Adam: Pass me the blunt dude.\n\nJames: OK bro!",
       "link": "http://blunt.urbanup.com/13773186",
-      "last_used": "2026-10-20"
+      "last_used": "2026-12-01"
     },
     {
       "word": "booty",
