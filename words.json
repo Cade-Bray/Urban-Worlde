@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "blunt",
-    "description": "noun: blunt; plural noun: blunts\na hollowed-out cigar filled with cannabis.",
-    "example": "Adam: Pass me the blunt dude.\n\nJames: OK bro!",
-    "link": "http://blunt.urbanup.com/13773186",
-    "last_used": "2026-12-01"
+    "word": "theeb",
+    "description": "Someone who is overly obsessed with the theatre, goes to a lot of Broadway shows and searches all over YouTube for musicals that he/she can watch online.Made out of the first letters from 'theatre' and the last 3 letters from 'weeb'.",
+    "example": "You're going to a Broadway show again this weekend? God, you're such a theeb.",
+    "link": "https://www.urbandictionary.com/define.php?term=theeb",
+    "last_used": "2026-12-02"
   },
   "fallback_words": [
     {
@@ -244,6 +244,13 @@
       "example": "Millennial optimism may be gone, but Gen Z whimsy (WhimZ) is in.",
       "link": "https://www.urbandictionary.com/define.php?term=WhimZ",
       "last_used": "2026-11-16"
+    },
+    {
+      "word": "theeb",
+      "description": "Someone who is overly obsessed with the theatre, goes to a lot of Broadway shows and searches all over YouTube for musicals that he/she can watch online.Made out of the first letters from 'theatre' and the last 3 letters from 'weeb'.",
+      "example": "You're going to a Broadway show again this weekend? God, you're such a theeb.",
+      "link": "https://www.urbandictionary.com/define.php?term=theeb",
+      "last_used": "2026-12-02"
     }
   ]
 }
