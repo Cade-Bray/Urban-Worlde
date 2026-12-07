@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "chefs",
-    "description": "The bro name for the Kansas City Chiefs. It's been scientifically proven that if a fan refers to the Kansas City Chiefs as the Chefs, the team is statistically more likely to win.",
-    "example": "The Chefs are takin state.",
-    "link": "http://chefs.urbanup.com/5350916",
-    "last_used": "2026-12-06"
+    "word": "bloft",
+    "description": "Noun\n1. a formerly unfinished (or demolished) basement of a building, warehouse, factory, or home, made over into a stylish living space but which retains elements of the original space and purpose.2. any converted or adapted below-grade space that has high enough ceilings and enough natural light that the resident artists or dancers, gallery curator or director and their patrons could possibly forget they're living working or sleeping underground.3. an awesome and legal basement apartment featuring heated polished concrete floors, glass block walls, exposed rock foundation wall, sunken soaker tub.Verb\n1. To create a living space in the basement of one's home that is so expensive and luxurious that you want to go down and live in it yourself, but you can't afford it.Origin:2010; E compound formation basement + loft (n.), See loft",
+    "example": "Mmm, I can't wait to show you my bloft!When you're on holiday, can I please bloft-sit for you?Hey Jen, isn't it time you had another bloft party?Ashley, if you ever give up your fantastic bloft, can you please let me know first!Before I moved into my bloft, I never imagined that such luxury could be found underground!",
+    "link": "https://www.urbandictionary.com/define.php?term=bloft",
+    "last_used": "2026-12-07"
   },
   "fallback_words": [
     {
@@ -251,6 +251,13 @@
       "example": "You're going to a Broadway show again this weekend? God, you're such a theeb.",
       "link": "https://www.urbandictionary.com/define.php?term=theeb",
       "last_used": "2026-12-02"
+    },
+    {
+      "word": "bloft",
+      "description": "Noun\n1. a formerly unfinished (or demolished) basement of a building, warehouse, factory, or home, made over into a stylish living space but which retains elements of the original space and purpose.2. any converted or adapted below-grade space that has high enough ceilings and enough natural light that the resident artists or dancers, gallery curator or director and their patrons could possibly forget they're living working or sleeping underground.3. an awesome and legal basement apartment featuring heated polished concrete floors, glass block walls, exposed rock foundation wall, sunken soaker tub.Verb\n1. To create a living space in the basement of one's home that is so expensive and luxurious that you want to go down and live in it yourself, but you can't afford it.Origin:2010; E compound formation basement + loft (n.), See loft",
+      "example": "Mmm, I can't wait to show you my bloft!When you're on holiday, can I please bloft-sit for you?Hey Jen, isn't it time you had another bloft party?Ashley, if you ever give up your fantastic bloft, can you please let me know first!Before I moved into my bloft, I never imagined that such luxury could be found underground!",
+      "link": "https://www.urbandictionary.com/define.php?term=bloft",
+      "last_used": "2026-12-07"
     }
   ]
 }
