@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "glaze",
-    "description": "(Adj.) A coating of ejactulate upon a surface.",
-    "example": "Nice aim! The fuckin' Wigga did a window glaze again, dude!\n\nSorry man! I missed my biatch",
-    "link": "http://glaze.urbanup.com/9580",
-    "last_used": "2026-12-08"
+    "word": "asere",
+    "description": "Asere takes its name from the sacred Efik-language greeting of the Afro-Cuban Abaku\u00e1 religion, meaning literally, \"I salute you.\" Today, it is a common greeting among Cubans. Meaning friend, buddy, homie, dude, etc.",
+    "example": "\u00bfQue bola, asere? \"How's it going, buddy?\"",
+    "link": "https://www.urbandictionary.com/define.php?term=asere",
+    "last_used": "2026-12-09"
   },
   "fallback_words": [
     {
@@ -258,6 +258,13 @@
       "example": "Mmm, I can't wait to show you my bloft!When you're on holiday, can I please bloft-sit for you?Hey Jen, isn't it time you had another bloft party?Ashley, if you ever give up your fantastic bloft, can you please let me know first!Before I moved into my bloft, I never imagined that such luxury could be found underground!",
       "link": "https://www.urbandictionary.com/define.php?term=bloft",
       "last_used": "2026-12-07"
+    },
+    {
+      "word": "asere",
+      "description": "Asere takes its name from the sacred Efik-language greeting of the Afro-Cuban Abaku\u00e1 religion, meaning literally, \"I salute you.\" Today, it is a common greeting among Cubans. Meaning friend, buddy, homie, dude, etc.",
+      "example": "\u00bfQue bola, asere? \"How's it going, buddy?\"",
+      "link": "https://www.urbandictionary.com/define.php?term=asere",
+      "last_used": "2026-12-09"
     }
   ]
 }
