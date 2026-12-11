@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "crine",
-    "description": "A \"word\" aggravating people say in replace of \"I'm crying\". Usually used when things are remotely funny.",
-    "example": "*See's a Kermit the Frog: But That's None Of My Business meme.*\nI'M CRINE!",
-    "link": "http://crine.urbanup.com/7816044",
-    "last_used": "2026-12-10"
+    "word": "finna",
+    "description": "Abbreviation of \"fixing to\". Normally means \"going to\".",
+    "example": "I'm finna go da' sto!",
+    "link": "http://finna.urbanup.com/151335",
+    "last_used": "2026-12-11"
   },
   "fallback_words": [
     {
@@ -131,7 +131,7 @@
       "description": "Abbreviation of \"fixing to\". Normally means \"going to\".",
       "example": "I'm finna go da' sto!",
       "link": "http://finna.urbanup.com/151335",
-      "last_used": "2026-10-28"
+      "last_used": "2026-12-11"
     },
     {
       "word": "fleek",
