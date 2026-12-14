@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "bouji",
-    "description": "A bit shit, or very shit. Like a really bad idea on The Apprentice TV Reality Show.\nOur Product design is Bouji.\nWe've done a really Bouji job at this task.",
-    "example": "Our Product design is Bouji.\nWe've done a really Bouji job at this task.",
-    "link": "http://bouji.urbanup.com/16891433",
-    "last_used": "2026-12-13"
+    "word": "clout",
+    "description": "Clout is being famous and having influence",
+    "example": "Wow - Rice, Mitch, and Banks have hella clout",
+    "link": "http://clout.urbanup.com/11939533",
+    "last_used": "2026-12-14"
   },
   "fallback_words": [
     {
@@ -68,7 +68,7 @@
       "description": "Clout is being famous and having influence",
       "example": "Wow - Rice, Mitch, and Banks have hella clout",
       "link": "http://clout.urbanup.com/11939533",
-      "last_used": "2026-09-21"
+      "last_used": "2026-12-14"
     },
     {
       "word": "crine",
