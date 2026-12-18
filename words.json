@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "ijboc",
-    "description": "i just burst out crying(a riff off ijbol (i just burst out laughing))",
-    "example": "*tweet of a sad scene from a movie*quote retweet: IJBOC \ud83d\ude2d",
-    "link": "https://www.urbandictionary.com/define.php?term=ijboc",
-    "last_used": "2026-12-17"
+    "word": "glowy",
+    "description": "Term used for undercover FBI agents and other obvious government honeypots on 4chan intending to induce people to commit hate crimes and other criminal offenses.",
+    "example": "\"STFU glowy, you're just trying to stay relevant.\"\n\n\"Don't trust them, they're glowies.\"",
+    "link": "http://glowy.urbanup.com/14261629",
+    "last_used": "2026-12-18"
   },
   "fallback_words": [
     {
@@ -152,7 +152,7 @@
       "description": "Term used for undercover FBI agents and other obvious government honeypots on 4chan intending to induce people to commit hate crimes and other criminal offenses.",
       "example": "\"STFU glowy, you're just trying to stay relevant.\"\n\n\"Don't trust them, they're glowies.\"",
       "link": "http://glowy.urbanup.com/14261629",
-      "last_used": "2026-11-03"
+      "last_used": "2026-12-18"
     },
     {
       "word": "gyatt",
