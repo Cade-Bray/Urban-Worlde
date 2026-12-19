@@ -1,10 +1,10 @@
 {
   "today": {
-    "word": "glowy",
-    "description": "Term used for undercover FBI agents and other obvious government honeypots on 4chan intending to induce people to commit hate crimes and other criminal offenses.",
-    "example": "\"STFU glowy, you're just trying to stay relevant.\"\n\n\"Don't trust them, they're glowies.\"",
-    "link": "http://glowy.urbanup.com/14261629",
-    "last_used": "2026-12-18"
+    "word": "chirp",
+    "description": "This is what you are doing when you insult someone. You are chirping them.",
+    "example": "Did you see Fabian chirping that guy about his mom?\n\nJane got chirped so badly.",
+    "link": "http://chirp.urbanup.com/2299253",
+    "last_used": "2026-12-19"
   },
   "fallback_words": [
     {
@@ -61,7 +61,7 @@
       "description": "This is what you are doing when you insult someone. You are chirping them.",
       "example": "Did you see Fabian chirping that guy about his mom?\n\nJane got chirped so badly.",
       "link": "http://chirp.urbanup.com/2299253",
-      "last_used": "2026-11-18"
+      "last_used": "2026-12-19"
     },
     {
       "word": "clout",
